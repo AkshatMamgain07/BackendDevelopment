@@ -1,11 +1,3 @@
-# Coursework Assignments
-
-This directory contains individual assignments and theoretical research papers completed as part of the Backend Development coursework.
-
----
-
-## 📁 Assignments List
-
 | Assignment | Directory / Document | Topic | Technologies |
 | :--- | :--- | :--- | :--- |
 | **Assignment 1** | [`./notes-app`](./notes-app) | Interactive browser-based Note Taking application with editing, dynamic creation, and `localStorage` persistence | HTML5, CSS3, JavaScript (DOM & LocalStorage) |
