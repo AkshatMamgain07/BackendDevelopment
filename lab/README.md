@@ -1,29 +1,5 @@
-# Backend Lab
 
-This directory contains the complete set of practical laboratory experiments completed as part of the **Backend Development Lab** coursework.
-
-Browse the [Lab Reports website](./index.html) for searchable reports, download buttons, and a rendered README guide for each experiment. Each of the ten downloadable experiment PDFs includes the aim, requirements, concepts, procedure, learning outcome, and a representative code snippet with its source file.
-
-The downloadable reports are stored in [`reports/pdf/`](./reports/pdf/). To rebuild them, install `reportlab` with `python -m pip install reportlab` and run `python lab/tools/build_lab_report_pdfs.py` from the repository root.
-
-The experiments focus on implementing core backend concepts across diverse technology stacks, web frameworks, templating systems, database layers, and containerized architectures.
-
----
-
-## 🛠️ Technologies Used
-
-- **Node.js** – Server-side JavaScript runtime
-- **Express.js** – Minimalist web framework for Node.js
-- **EJS** – Server-side templating engine
-- **MongoDB & Mongoose** – NoSQL database and Object Data Modeling
-- **Python & FastAPI** – Modern, high-performance web framework for APIs
-- **Django** – Full-stack Python web framework (MVT architecture)
-- **Docker** – Containerization platform
-- **HTML5 & CSS3** – Semantic web elements, modern layouts, and animations
-
----
-
-## 📁 Laboratory Experiments Directory
+## Lab Experiments 
 
 | Experiment | Directory | Description | Stack |
 | :--- | :--- | :--- | :--- |
