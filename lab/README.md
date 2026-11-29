@@ -4,6 +4,8 @@ This directory contains the complete set of practical laboratory experiments com
 
 Browse the [Lab Reports website](./index.html) for searchable reports, download buttons, and a rendered README guide for each experiment. Each of the ten downloadable experiment PDFs includes the aim, requirements, concepts, procedure, learning outcome, and a representative code snippet with its source file.
 
+The downloadable reports are stored in [`reports/pdf/`](./reports/pdf/). To rebuild them, install `reportlab` with `python -m pip install reportlab` and run `python lab/tools/build_lab_report_pdfs.py` from the repository root.
+
 The experiments focus on implementing core backend concepts across diverse technology stacks, web frameworks, templating systems, database layers, and containerized architectures.
 
 ---

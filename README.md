@@ -24,7 +24,9 @@ BackendDevelopment/
 │   ├── Exp15/               # Baseline Django To-Do application
 │   ├── Exp15B/              # Multi-app Django system & modern Python uv management
 │   ├── Exam01B/             # Eisenhower Matrix SSR To-Do Application
-│   └── FastAPI Docker Lab/  # FastAPI containerization with Docker
+│   ├── FastAPI Docker Lab/  # FastAPI containerization with Docker
+│   ├── reports/pdf/         # Downloadable lab reports used by the Pages site
+│   └── tools/               # Script for building the lab report PDFs
 │
 ├── Theory/                  # Theory concepts, lectures, and architecture demos
 │   ├── Task_1/              # Express.js + EJS templating
