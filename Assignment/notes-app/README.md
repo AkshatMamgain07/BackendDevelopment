@@ -1,34 +1,51 @@
-# Assignment - Browser Notes Application
+# Assignment 1 — Notes App
 
-## Aim
-To build an interactive and responsive web-based Notes Application with complete CRUD functionality (Create, Read, Update, Delete) and client-side persistence using the HTML5 `localStorage` API.
+A small browser based notes app built with HTML, CSS, and JavaScript. Notes are saved in the browser, so the project does not need a server or a database.
 
-## Student Information
-- **Name:** Akshat Mamgain
-- **SAP ID:** 590014875
+## Requirements
 
-## Technologies Used
-- HTML5
-- CSS3
-- JavaScript (ES6+, DOM Manipulation, LocalStorage API)
-
-## Files
-- `index.html` — Application structure including note input textarea, submission button, and dynamic notes display container.
-- `style.css` — Clean styling, responsive layout, card styling for individual notes, and action button formatting.
-- `script.js` — Client-side logic for adding, reading, updating, and deleting notes, alongside syncing with `localStorage`.
+- A modern web browser with JavaScript enabled
+- No package installation, build tools, or server required
 
 ## Features
-- **Add Notes**: Create notes with automatic generation of creation and last updated timestamps.
-- **View Notes**: Displays all stored notes in organized cards.
-- **Edit Notes**: Inline prompt allowing users to modify existing note content while preserving the initial creation timestamp.
-- **Delete Notes**: Removes specific notes by unique ID and updates storage.
-- **Persistent Storage**: Uses `localStorage` so notes survive browser refreshes and restarts.
 
-## How to Run
-Open `index.html` directly in any web browser:
-```bash
-start Assignment/notes-app/index.html
+- Add, view, edit, complete, reopen, and delete notes
+- Add a category to each note (uses **General** when left blank)
+- Search note text and categories, and filter by status
+- Save notes and the selected light/dark theme in `localStorage`
+- Reorder notes by dragging their cards
+- Import and export notes as JSON
+- Responsive layout for desktop and mobile screens
+
+## Project files
+
+```text
+notes-app/
+├── index.html   # Page structure and controls
+├── style.css    # Layout, responsive styles, and themes
+├── script.js    # Note actions, filtering, storage, and JSON transfer
+└── README.md    # Requirements, steps, and run instructions
 ```
 
-## Learning Outcome
-Strengthened proficiency in event handling, DOM manipulation, JSON serialization/deserialization (`JSON.stringify`/`JSON.parse`), and client-side data persistence with `localStorage`.
+## Steps to use the app
+
+1. Open the app in a browser (steps below).
+2. Enter note text and optionally enter a category.
+3. Select **Add note**. The note appears in the collection and is saved automatically.
+4. Use **Search notes** or the status menu to find notes.
+5. Use **Complete**, **Reopen**, **Edit**, or **Delete** on a note as needed. Deleting asks for confirmation.
+6. Drag a note card to change its order.
+7. Use **Export JSON** to download a backup, or **Import JSON** to replace the current collection with a saved JSON list.
+8. Use the theme button in the header to switch between light and dark mode.
+
+## How to run
+
+1. Download or clone this repository.
+2. Open the `Assignment/notes-app` folder.
+3. Double-click `index.html` (or open that file in your web browser).
+
+The app runs locally in the browser. Notes and theme settings are stored in that browser's `localStorage`; clearing browser site data removes them.
+
+## Storage format
+
+Each note is saved with an ID, text, category, completion status, and creation/update timestamps. The app uses the `notes` and `theme` keys in `localStorage`. Import expects a JSON array of note objects.
