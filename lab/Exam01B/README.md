@@ -126,3 +126,27 @@ Exam01B/
 │   ├── index.ejs           # Main Eisenhower Matrix dashboard
 │   └── new.ejs             # New task creation form
 └── README.md               # Project documentation
+
+## Requirements
+- Node.js 18 or later and npm
+- MongoDB server running locally at `mongodb://127.0.0.1:27017`
+- A modern web browser and terminal
+- Project dependencies installed from `package.json`
+
+## How to Run
+1. Start your local MongoDB service.
+2. Open a terminal in `lab/Exam01B`.
+3. Install dependencies with `npm install`.
+4. Start the app with `node app.js`.
+5. Open `http://localhost:3000/` in your browser.
+6. Stop the server with `Ctrl+C` when finished.
+
+## Steps to Perform
+1. From the dashboard, create a task with a title and description.
+2. Select the urgent and important options and save the task.
+3. Confirm it appears in the matching Eisenhower quadrant: Do, Schedule, Delegate, or Eliminate.
+4. Mark the task complete, then use Redo to restore it.
+5. Delete the task and confirm it disappears from the dashboard.
+6. Create tasks with other urgency/importance combinations to compare their placement.
+
+The app stores tasks in the local `todo_lab` MongoDB database and `tasks` collection.

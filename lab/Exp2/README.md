@@ -11,6 +11,11 @@ To design and style web documents using various Cascading Style Sheets (CSS) tec
 - HTML5
 - CSS3 (Flexbox, CSS Grid, Transitions, Keyframe Animations)
 
+## Requirements
+- A modern web browser
+- Code editor
+- No Node.js or package installation required; the demonstrations are static HTML and CSS.
+
 ## How to Create the Experiment
 1. Create a folder named `Exp2` inside the `lab/` directory.
 2. Create six part folders: `parta`, `partb`, `partc`, `partd`, `parte`, and `partf`.

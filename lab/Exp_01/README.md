@@ -27,6 +27,16 @@ After completing this experiment, students will be able to:
 
 ---
 
+## Steps to Perform
+1. Open `code.html` in a code editor and review the HTML5 document structure.
+2. Open the file in a browser and inspect the semantic layout, text, lists, and table.
+3. Try the form controls, including the range input, validation, and dialog interaction.
+4. Test the multimedia, progress, meter, details, and datalist examples.
+5. Use browser developer tools to inspect the DOM and check the page at a narrow viewport.
+6. Change a sample element or attribute, refresh the page, and observe the result.
+
+---
+
 ## Experiment Structure & Hands-On Parts[cite: 1]
 
 The implementation covers the following core sections:
@@ -63,6 +73,6 @@ The implementation covers the following core sections:
 ---
 
 ## How to Run Locally[cite: 1]
-1. Clone this repository or download the project files[cite: 1].
-2. Open the folder in **Visual Studio Code**[cite: 1].
-3. Open `index.html` using the **Live Server** extension to preview the web page live in your browser[cite: 1].
+1. Clone or download the repository and open the `lab/Exp_01` folder.
+2. Open `code.html` directly in a modern browser, or use VS Code Live Server from this folder.
+3. Keep the browser developer tools available while exploring interactive examples.
