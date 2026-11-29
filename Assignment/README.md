@@ -9,4 +9,4 @@ This directory contains individual assignments and theoretical research papers c
 | Assignment | Directory / Document | Topic | Technologies |
 | :--- | :--- | :--- | :--- |
 | **Assignment 1** | [`./notes-app`](./notes-app) | Interactive browser-based Note Taking application with editing, dynamic creation, and `localStorage` persistence | HTML5, CSS3, JavaScript (DOM & LocalStorage) |
-| **Assignment 2** | [`./Assignment2_PostgreSQL_JSONB`](./Assignment2_PostgreSQL_JSONB) | Theoretical and practical analysis of `JSONB` in PostgreSQL, hybrid relational/NoSQL architectures, GIN indexing, and query operators | PostgreSQL, JSONB, SQL vs NoSQL |
+| **Assignment 2** | [README](./Assignment2_PostgreSQL_JSONB/README.md) · [SQL practical](./Assignment2_PostgreSQL_JSONB/Assignment2.sql) · [Paper](./Assignment2_PostgreSQL_JSONB/Assignment2.md) | Theoretical and practical analysis of `JSONB` in PostgreSQL, hybrid relational/NoSQL architectures, GIN indexing, and query operators | PostgreSQL, JSONB, SQL vs NoSQL |

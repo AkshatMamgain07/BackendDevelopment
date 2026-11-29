@@ -1,5 +1,7 @@
 # JSONB in PostgreSQL and How PostgreSQL Can Work as Both SQL and NoSQL
 
+> **Practical code:** Run the companion [`Assignment2.sql`](./Assignment2.sql) script to create sample user and product tables and try the JSONB queries, updates, and GIN indexes described below. See the [assignment README](./README.md) for requirements and run instructions.
+
 ## 1. Introduction
 
 PostgreSQL is mainly known as a **relational SQL database**, where data is stored in tables with rows and columns. But PostgreSQL also supports a data type called **JSONB**, which allows us to store JSON documents inside a table.
